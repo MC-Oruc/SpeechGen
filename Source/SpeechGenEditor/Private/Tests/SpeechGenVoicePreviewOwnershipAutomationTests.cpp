@@ -1,4 +1,5 @@
 #include "Misc/AutomationTest.h"
+#include "UObject/Package.h"
 
 #include "Engine/GameInstance.h"
 #include "SpeechGen/SpeechGenSubsystem.h"

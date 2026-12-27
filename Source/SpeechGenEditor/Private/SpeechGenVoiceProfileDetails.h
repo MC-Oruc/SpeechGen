@@ -1,6 +1,7 @@
 #pragma once
 
 #include "IDetailCustomization.h"
+#include "UObject/WeakObjectPtr.h"
 
 class USpeechGenVoiceProfile;
 
